@@ -1,0 +1,13 @@
+{
+    "controller": "ps5",
+    "buttons": {
+        "cross": {"x": 400, "y": 300, "image": "button_cross.png"},
+        "circle": {"x": 500, "y": 300, "image": "button_circle.png"},
+        "triangle": {"x": 450, "y": 250, "image": "button_triangle.png"},
+        "square": {"x": 350, "y": 250, "image": "button_square.png"}
+    },
+    "touchpad": {
+        "ps_logo": {"x": 400, "y": 150, "image": "touchpad_ps_logo.png"},
+        "trophy": {"x": 400, "y": 150, "image": "touchpad_trophy.png"}
+    }
+}
